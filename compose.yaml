@@ -1,0 +1,14 @@
+services:
+  voiceguard:
+    build: .
+    ports:
+      - '127.0.0.1:8000:8000'
+    volumes:
+      - audit-data:/app/data
+    environment:
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-20b}
+      VOICEGUARD_PASSWORD: ${VOICEGUARD_PASSWORD:-}
+    init: true
+volumes:
+  audit-data:

@@ -1,0 +1,10 @@
+[project]
+name = "voiceaudit"
+version = "1.0.0"
+description = "Invariant-based safety auditing for autonomous voice agents"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
